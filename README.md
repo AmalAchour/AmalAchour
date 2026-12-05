@@ -29,4 +29,4 @@ Transitioning toward QA Engineering and Test Automation.
 ## Connect with me
 
 LinkedIn:
-linkedin.com/in/amal-achour-a9b547194
+https://www.linkedin.com/in/amal-achour/
